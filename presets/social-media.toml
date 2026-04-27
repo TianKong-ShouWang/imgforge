@@ -1,0 +1,22 @@
+# 社交媒体图片预设
+# 用法: imgforge preset --config presets/social-media.toml -i ./photos
+
+[preset]
+name = "社交媒体图片"
+description = "调整为 1080x1080 并转换为 JPG"
+
+[output]
+format = "jpg"
+quality = 85
+
+[[operations]]
+type = "resize"
+width = 1080
+height = 1080
+keep_aspect = true
+filter = "LANCZOS"
+
+[[operations]]
+type = "convert"
+format = "jpg"
+quality = 85

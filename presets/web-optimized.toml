@@ -1,0 +1,22 @@
+# Web 优化预设
+# 用法: imgforge preset --config presets/web-optimized.toml -i ./photos
+
+[preset]
+name = "Web 优化"
+description = "生成缩略图 + 全尺寸 WebP 版本"
+
+[output]
+format = "webp"
+quality = 80
+
+[[operations]]
+type = "resize"
+width = 1920
+height = 0
+keep_aspect = true
+filter = "LANCZOS"
+
+[[operations]]
+type = "convert"
+format = "webp"
+quality = 80
